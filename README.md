@@ -1,5 +1,6 @@
 # MH370 Zero Western Australia Debris Negative-Evidence Audit (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25166355.svg)](https://doi.org/10.5281/zenodo.25166355)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 > **AI-Assistance & Peer-Review Disclosure:** Directed by Ricardo Pinho (`ORCID: 0009-0006-2744-2599`); analysis, code, and independent blind `CLEAN_ROOM` refereeing (R1 & R2) were performed by AI agents; all headline numbers were reproduced bit-for-bit from an isolated fresh clone (`8/8` pytest passing with raw data; `7 passed / 1 skipped` without raw data). **Not externally peer-reviewed.**
@@ -76,7 +77,7 @@ Raw oceanographic files (> 5 MB: NOAA GDP `gdp_tracks_io_2005_2024.npz`, `gdp_mo
 
 See `CITATION.cff` or cite as:
 
-> Pinho, R. (2026). *Pre-Registered Hierarchical Bayesian Audit of Zero MH370 Debris in Western Australia Using Real NOAA GDP Drifters (2005–2024)* (Version 1.0.0). GitHub: https://github.com/rpinho/mh370-wa-beach-effort-2026
+> Pinho, R. (2026). *Pre-Registered Hierarchical Bayesian Audit of Zero MH370 Debris in Western Australia Using Real NOAA GDP Drifters (2005–2024)* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25166355 (Concept DOI: `10.5281/zenodo.25166354`)
 
 ## License
 

@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-wa-beach-effort-2026
-- **Zenodo DOI:** *(Pending minting — updated post-Zenodo publish)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25166355 (Concept DOI: `10.5281/zenodo.25166354`; Record: https://zenodo.org/records/25166355)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis, code, and independent blind `CLEAN_ROOM` refereeing (R1 & R2) were performed by AI agents; all headline numbers were reproduced bit-for-bit from an isolated fresh clone (`8/8` pytest passed with raw data; `7 passed / 1 skipped` without raw data). Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R2 **`VERDICT: ACCEPT`** (`8/8` pytest passed with raw data; fresh-clone bit-for-bit reproducibility verified for `null_suite.json`, `unblind_results.json`, and `r1_checks.json` — see `REFEREE_R1.md` and `REFEREE_R2.md`).
