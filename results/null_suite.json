@@ -1,0 +1,35 @@
+{
+  "total_trials": 4000,
+  "null_calibration": {
+    "n_trials": 1000,
+    "false_exclusion_rate_rho0": 0.0,
+    "false_exclusion_rate_rho001": 0.017,
+    "pass": true
+  },
+  "planted_injection": {
+    "n_trials": 1000,
+    "bf_rho050_when_kwa0": 0.031410474297083164,
+    "bf_rho100_when_kwa0": 0.008342125383035647,
+    "injection_true_bin_retention_rate": 0.994,
+    "injection_wrong_zero_bin_exclusion_rate": 0.969,
+    "mean_k_wa_injected": 6.13,
+    "pass": true
+  },
+  "gdp_latitude_permutation": {
+    "n_trials": 1000,
+    "n_bin_trials": 11000,
+    "total_gdp_crossings": 1894,
+    "median_max_neg_log10_bf": 0.6801843863443247,
+    "p95_max_neg_log10_bf": 1.0088525825172032,
+    "per_bin_false_strong_exclusion_rate": 0.005454545454545455,
+    "fwer_any_strong_exclusion": 0.053,
+    "pass": true
+  },
+  "overdispersion_stress": {
+    "n_trials": 1000,
+    "false_exclusion_rate_binom_model": 0.032,
+    "false_exclusion_rate_overdispersed_model": 0.022,
+    "pass": true
+  },
+  "all_passed": true
+}
